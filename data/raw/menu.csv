@@ -1,0 +1,31 @@
+﻿menu_id,menu_name,category,selling_price,ingredient_cost,station,gross_profit_per_item,food_cost_percentage
+MN001,Rendang Daging,Makanan Utama,35000,18000,Hot Kitchen,17000,51.43
+MN002,Ayam Pop,Makanan Utama,28000,14000,Hot Kitchen,14000,50.0
+MN003,Dendeng Balado,Makanan Utama,32000,16500,Hot Kitchen,15500,51.56
+MN004,Gulai Tunjang,Makanan Utama,33000,17500,Hot Kitchen,15500,53.03
+MN005,Gulai Ayam,Makanan Utama,27000,13500,Hot Kitchen,13500,50.0
+MN006,Ikan Bakar Padang,Makanan Utama,38000,20500,Grill Station,17500,53.95
+MN007,Ayam Bakar Padang,Makanan Utama,30000,15000,Grill Station,15000,50.0
+MN008,Sate Padang,Makanan Utama,25000,12000,Hot Kitchen,13000,48.0
+MN009,Soto Padang,Makanan Utama,26000,13000,Hot Kitchen,13000,50.0
+MN010,Nasi Goreng Rendang,Makanan Utama,29000,14500,Wok Station,14500,50.0
+MN011,Nasi Kapau,Makanan Utama,32000,16500,Hot Kitchen,15500,51.56
+MN012,Ayam Goreng Lengkuas,Makanan Utama,27000,13500,Hot Kitchen,13500,50.0
+MN013,Perkedel Kentang,Lauk Tambahan,8000,3500,Hot Kitchen,4500,43.75
+MN014,Telur Balado,Lauk Tambahan,9000,4000,Hot Kitchen,5000,44.44
+MN015,Sambal Ijo,Lauk Tambahan,5000,1800,Cold Station,3200,36.0
+MN016,Kerupuk Jangek,Lauk Tambahan,7000,3000,Cold Station,4000,42.86
+MN017,Sayur Nangka,Lauk Tambahan,10000,4500,Hot Kitchen,5500,45.0
+MN018,Gulai Pakis,Lauk Tambahan,10000,4500,Hot Kitchen,5500,45.0
+MN019,Teh Talua,Minuman,15000,7000,Beverage,8000,46.67
+MN020,Es Teh Manis,Minuman,8000,2500,Beverage,5500,31.25
+MN021,Teh Hangat,Minuman,7000,2000,Beverage,5000,28.57
+MN022,Kopi Minang,Minuman,12000,5000,Beverage,7000,41.67
+MN023,Es Jeruk,Minuman,12000,5000,Beverage,7000,41.67
+MN024,Jus Alpukat,Minuman,16000,8000,Beverage,8000,50.0
+MN025,Air Mineral,Minuman,6000,2500,Beverage,3500,41.67
+MN026,Pisang Kapik,Dessert,12000,5000,Dessert,7000,41.67
+MN027,Kue Padang,Dessert,10000,4500,Dessert,5500,45.0
+MN028,Lamang Tapai,Dessert,15000,7000,Dessert,8000,46.67
+MN029,Bubur Kampiun,Dessert,18000,9000,Dessert,9000,50.0
+MN030,Sala Lauak,Snack,12000,5000,Hot Kitchen,7000,41.67
